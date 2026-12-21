@@ -2,7 +2,7 @@
 
 An interactive unit-economics model for TrustLayer, a risk-based translation service pitched at The Boardroom 2026. It loads the base case from the pitch and recalculates ARR, margin, break-even and CAC payback as you change any assumption.
 
-Live: https://the-boardroom-rotman.vercel.app
+Live: https://idontreallyknow-20.github.io/trustlayer
 
 ## Run it
 
@@ -23,4 +23,4 @@ Then open http://localhost:3000. Deploys to Vercel as a static site (`vercel.jso
 
 ---
 
-Built by [Joseph Leung](https://josephleung-site.vercel.app).
+Built by [Joseph Leung](https://idontreallyknow-20.github.io).
