@@ -1,0 +1,2670 @@
+[
+ {
+  "in": {
+   "customers": 100,
+   "mix_llf": 30,
+   "mix_frfi": 50,
+   "mix_sra": 20,
+   "p1": 0.08,
+   "p2": 0.16,
+   "p3": 0.34,
+   "c1": 0.025,
+   "c2": 0.075,
+   "c3": 0.18,
+   "fixed": 1700000,
+   "build": 1200000,
+   "cac": 14500
+  },
+  "raw": {
+   "arr": 21344000,
+   "gm": 0.5712846701649176,
+   "perCust": 121935,
+   "counts": {
+    "llf": 30,
+    "frfi": 50,
+    "sra": 20
+   },
+   "rawMix": 100,
+   "be": 13.94185426661746,
+   "beFull": 23.783163160700372,
+   "pb": 1.4269897896420225
+  },
+  "shown": {
+   "arr": "$21.3M",
+   "gm": "57%",
+   "be": "14",
+   "pb": "1.4mo",
+   "d_arr": "",
+   "d_gm": "",
+   "d_be": "",
+   "d_pb": "",
+   "cnt_llf": "30 firms",
+   "cnt_frfi": "50 banks and insurers",
+   "cnt_sra": "20 companies",
+   "mixnote": ""
+  },
+  "note": "$121,935 contribution per customer. At 100 customers you are 76 past the point where the build is paid back."
+ },
+ {
+  "in": {
+   "customers": 357,
+   "mix_llf": 75,
+   "mix_frfi": 13,
+   "mix_sra": 98,
+   "p1": 0.295,
+   "p2": 0.08,
+   "p3": 0.46,
+   "c1": 0.145,
+   "c2": 0.5,
+   "c3": 0.455,
+   "fixed": 3450000,
+   "build": 0,
+   "cac": 78000
+  },
+  "raw": {
+   "arr": 94238883.06451614,
+   "gm": -0.43580808260818626,
+   "perCust": -115042.20430107524,
+   "counts": {
+    "llf": 143.9516129032258,
+    "frfi": 24.951612903225804,
+    "sra": 188.09677419354838
+   },
+   "rawMix": 186,
+   "be": "Infinity",
+   "beFull": "Infinity",
+   "pb": "Infinity"
+  },
+  "shown": {
+   "arr": "$94.2M",
+   "gm": "-44%",
+   "be": "never",
+   "pb": "never",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "144 firms",
+   "cnt_frfi": "25 banks and insurers",
+   "cnt_sra": "188 companies",
+   "mixnote": "sums to 186%, scaled to 100"
+  },
+  "note": "Contribution per customer is -$115,042. Fixed cost is never covered."
+ },
+ {
+  "in": {
+   "customers": 348,
+   "mix_llf": 81,
+   "mix_frfi": 6,
+   "mix_sra": 62,
+   "p1": 0.28,
+   "p2": 0.48,
+   "p3": 0.255,
+   "c1": 0.27,
+   "c2": 0.33,
+   "c3": 0.655,
+   "fixed": 4000000,
+   "build": 3850000,
+   "cac": 36000
+  },
+  "raw": {
+   "arr": 147591704.69798657,
+   "gm": -0.08744955928662987,
+   "perCust": -37088.59060402685,
+   "counts": {
+    "llf": 189.18120805369128,
+    "frfi": 14.013422818791945,
+    "sra": 144.80536912751677
+   },
+   "rawMix": 149,
+   "be": "Infinity",
+   "beFull": "Infinity",
+   "pb": "Infinity"
+  },
+  "shown": {
+   "arr": "$147.6M",
+   "gm": "-9%",
+   "be": "never",
+   "pb": "never",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "189 firms",
+   "cnt_frfi": "14 banks and insurers",
+   "cnt_sra": "145 companies",
+   "mixnote": "sums to 149%, scaled to 100"
+  },
+  "note": "Contribution per customer is -$37,089. Fixed cost is never covered."
+ },
+ {
+  "in": {
+   "customers": 88,
+   "mix_llf": 45,
+   "mix_frfi": 63,
+   "mix_sra": 56,
+   "p1": 0.43,
+   "p2": 0.46,
+   "p3": 0.12,
+   "c1": 0.295,
+   "c2": 0.47,
+   "c3": 0.3,
+   "fixed": 1200000,
+   "build": 2250000,
+   "cac": 85500
+  },
+  "raw": {
+   "arr": 34376395.12195122,
+   "gm": 0.044227668418530736,
+   "perCust": 17277.134146341545,
+   "counts": {
+    "llf": 24.146341463414636,
+    "frfi": 33.80487804878049,
+    "sra": 30.04878048780488
+   },
+   "rawMix": 164,
+   "be": 69.45596357797,
+   "beFull": 199.68589528666374,
+   "pb": 59.38484885916434
+  },
+  "shown": {
+   "arr": "$34.4M",
+   "gm": "4%",
+   "be": "70",
+   "pb": "59mo",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "24 firms",
+   "cnt_frfi": "34 banks and insurers",
+   "cnt_sra": "30 companies",
+   "mixnote": "sums to 164%, scaled to 100"
+  },
+  "note": "$17,277 contribution per customer. Operating cost is covered. 112 more customers pay back the build."
+ },
+ {
+  "in": {
+   "customers": 173,
+   "mix_llf": 52,
+   "mix_frfi": 99,
+   "mix_sra": 43,
+   "p1": 0.285,
+   "p2": 0.115,
+   "p3": 0.185,
+   "c1": 0.19,
+   "c2": 0.065,
+   "c3": 0.445,
+   "fixed": 2450000,
+   "build": 2200000,
+   "cac": 35500
+  },
+  "raw": {
+   "arr": 36999438.65979381,
+   "gm": 0.05539193120385993,
+   "perCust": 11846.649484536034,
+   "counts": {
+    "llf": 46.371134020618555,
+    "frfi": 88.28350515463917,
+    "sra": 38.345360824742265
+   },
+   "rawMix": 194,
+   "be": 206.80952898944935,
+   "beFull": 392.51604481670995,
+   "pb": 35.95953442836956
+  },
+  "shown": {
+   "arr": "$37.0M",
+   "gm": "6%",
+   "be": "207",
+   "pb": "36mo",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "46 firms",
+   "cnt_frfi": "88 banks and insurers",
+   "cnt_sra": "38 companies",
+   "mixnote": "sums to 194%, scaled to 100"
+  },
+  "note": "$11,847 contribution per customer. 34 more customers before fixed cost is covered."
+ },
+ {
+  "in": {
+   "customers": 299,
+   "mix_llf": 30,
+   "mix_frfi": 18,
+   "mix_sra": 89,
+   "p1": 0,
+   "p2": 0.095,
+   "p3": 0.345,
+   "c1": 0.02,
+   "c2": 0.02,
+   "c3": 0.675,
+   "fixed": 1850000,
+   "build": 3500000,
+   "cac": 30000
+  },
+  "raw": {
+   "arr": 31815236.86131387,
+   "gm": -0.20976089946527385,
+   "perCust": -22319.7080291971,
+   "counts": {
+    "llf": 65.47445255474453,
+    "frfi": 39.284671532846716,
+    "sra": 194.24087591240877
+   },
+   "rawMix": 137,
+   "be": "Infinity",
+   "beFull": "Infinity",
+   "pb": "Infinity"
+  },
+  "shown": {
+   "arr": "$31.8M",
+   "gm": "-21%",
+   "be": "never",
+   "pb": "never",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "65 firms",
+   "cnt_frfi": "39 banks and insurers",
+   "cnt_sra": "194 companies",
+   "mixnote": "sums to 137%, scaled to 100"
+  },
+  "note": "Contribution per customer is -$22,320. Fixed cost is never covered."
+ },
+ {
+  "in": {
+   "customers": 208,
+   "mix_llf": 45,
+   "mix_frfi": 70,
+   "mix_sra": 3,
+   "p1": 0.24,
+   "p2": 0.07,
+   "p3": 0.46,
+   "c1": 0.07,
+   "c2": 0.48,
+   "c3": 0.265,
+   "fixed": 4100000,
+   "build": 2800000,
+   "cac": 20000
+  },
+  "raw": {
+   "arr": 58833152.54237288,
+   "gm": -0.3199391787635012,
+   "perCust": -90495.33898305084,
+   "counts": {
+    "llf": 79.32203389830508,
+    "frfi": 123.38983050847457,
+    "sra": 5.288135593220339
+   },
+   "rawMix": 118,
+   "be": "Infinity",
+   "beFull": "Infinity",
+   "pb": "Infinity"
+  },
+  "shown": {
+   "arr": "$58.8M",
+   "gm": "-32%",
+   "be": "never",
+   "pb": "never",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "79 firms",
+   "cnt_frfi": "123 banks and insurers",
+   "cnt_sra": "5 companies",
+   "mixnote": "sums to 118%, scaled to 100"
+  },
+  "note": "Contribution per customer is -$90,495. Fixed cost is never covered."
+ },
+ {
+  "in": {
+   "customers": 229,
+   "mix_llf": 89,
+   "mix_frfi": 1,
+   "mix_sra": 54,
+   "p1": 0.265,
+   "p2": 0.33,
+   "p3": 0.195,
+   "c1": 0.025,
+   "c2": 0.29,
+   "c3": 0.785,
+   "fixed": 3400000,
+   "build": 2400000,
+   "cac": 10500
+  },
+  "raw": {
+   "arr": 77814518.05555555,
+   "gm": -0.3587491876382038,
+   "perCust": -121903.47222222225,
+   "counts": {
+    "llf": 141.53472222222223,
+    "frfi": 1.5902777777777777,
+    "sra": 85.875
+   },
+   "rawMix": 144,
+   "be": "Infinity",
+   "beFull": "Infinity",
+   "pb": "Infinity"
+  },
+  "shown": {
+   "arr": "$77.8M",
+   "gm": "-36%",
+   "be": "never",
+   "pb": "never",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "142 firms",
+   "cnt_frfi": "2 banks and insurers",
+   "cnt_sra": "86 companies",
+   "mixnote": "sums to 144%, scaled to 100"
+  },
+  "note": "Contribution per customer is -$121,903. Fixed cost is never covered."
+ },
+ {
+  "in": {
+   "customers": 335,
+   "mix_llf": 48,
+   "mix_frfi": 40,
+   "mix_sra": 63,
+   "p1": 0.47,
+   "p2": 0.06,
+   "p3": 0.39,
+   "c1": 0.32,
+   "c2": 0.255,
+   "c3": 0.64,
+   "fixed": 150000,
+   "build": 2650000,
+   "cac": 76000
+  },
+  "raw": {
+   "arr": 96696086.09271523,
+   "gm": -0.27174925548463486,
+   "perCust": -78439.07284768215,
+   "counts": {
+    "llf": 106.49006622516556,
+    "frfi": 88.74172185430464,
+    "sra": 139.7682119205298
+   },
+   "rawMix": 151,
+   "be": "Infinity",
+   "beFull": "Infinity",
+   "pb": "Infinity"
+  },
+  "shown": {
+   "arr": "$96.7M",
+   "gm": "-27%",
+   "be": "never",
+   "pb": "never",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "106 firms",
+   "cnt_frfi": "89 banks and insurers",
+   "cnt_sra": "140 companies",
+   "mixnote": "sums to 151%, scaled to 100"
+  },
+  "note": "Contribution per customer is -$78,439. Fixed cost is never covered."
+ },
+ {
+  "in": {
+   "customers": 55,
+   "mix_llf": 71,
+   "mix_frfi": 90,
+   "mix_sra": 89,
+   "p1": 0.03,
+   "p2": 0.245,
+   "p3": 0.22,
+   "c1": 0.35,
+   "c2": 0.07,
+   "c3": 0.605,
+   "fixed": 5250000,
+   "build": 950000,
+   "cac": 95000
+  },
+  "raw": {
+   "arr": 10357787,
+   "gm": -0.5232467128354733,
+   "perCust": -98539.59999999996,
+   "counts": {
+    "llf": 15.62,
+    "frfi": 19.8,
+    "sra": 19.58
+   },
+   "rawMix": 250,
+   "be": "Infinity",
+   "beFull": "Infinity",
+   "pb": "Infinity"
+  },
+  "shown": {
+   "arr": "$10.4M",
+   "gm": "-52%",
+   "be": "never",
+   "pb": "never",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "16 firms",
+   "cnt_frfi": "20 banks and insurers",
+   "cnt_sra": "20 companies",
+   "mixnote": "sums to 250%, scaled to 100"
+  },
+  "note": "Contribution per customer is -$98,540. Fixed cost is never covered."
+ },
+ {
+  "in": {
+   "customers": 102,
+   "mix_llf": 8,
+   "mix_frfi": 89,
+   "mix_sra": 45,
+   "p1": 0.45,
+   "p2": 0.295,
+   "p3": 0.735,
+   "c1": 0.37,
+   "c2": 0.155,
+   "c3": 0.8,
+   "fixed": 1300000,
+   "build": 3550000,
+   "cac": 500
+  },
+  "raw": {
+   "arr": 40948151.408450715,
+   "gm": 0.22635237364324115,
+   "perCust": 90869.7183098593,
+   "counts": {
+    "llf": 5.746478873239437,
+    "frfi": 63.929577464788736,
+    "sra": 32.32394366197183
+   },
+   "rawMix": 142,
+   "be": 14.30619599333512,
+   "beFull": 53.373115821288714,
+   "pb": 0.06602859689231594
+  },
+  "shown": {
+   "arr": "$40.9M",
+   "gm": "23%",
+   "be": "15",
+   "pb": "0.1mo",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "6 firms",
+   "cnt_frfi": "64 banks and insurers",
+   "cnt_sra": "32 companies",
+   "mixnote": "sums to 142%, scaled to 100"
+  },
+  "note": "$90,870 contribution per customer. At 102 customers you are 48 past the point where the build is paid back."
+ },
+ {
+  "in": {
+   "customers": 332,
+   "mix_llf": 28,
+   "mix_frfi": 17,
+   "mix_sra": 90,
+   "p1": 0.485,
+   "p2": 0.17,
+   "p3": 0.7,
+   "c1": 0.38,
+   "c2": 0.33,
+   "c3": 0.75,
+   "fixed": 5150000,
+   "build": 1200000,
+   "cac": 57500
+  },
+  "raw": {
+   "arr": 116627911.1111111,
+   "gm": -0.030195681511471194,
+   "perCust": -10607.40740740748,
+   "counts": {
+    "llf": 68.85925925925926,
+    "frfi": 41.8074074074074,
+    "sra": 221.33333333333331
+   },
+   "rawMix": 135,
+   "be": "Infinity",
+   "beFull": "Infinity",
+   "pb": "Infinity"
+  },
+  "shown": {
+   "arr": "$116.6M",
+   "gm": "-3%",
+   "be": "never",
+   "pb": "never",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "69 firms",
+   "cnt_frfi": "42 banks and insurers",
+   "cnt_sra": "221 companies",
+   "mixnote": "sums to 135%, scaled to 100"
+  },
+  "note": "Contribution per customer is -$10,607. Fixed cost is never covered."
+ },
+ {
+  "in": {
+   "customers": 224,
+   "mix_llf": 67,
+   "mix_frfi": 96,
+   "mix_sra": 63,
+   "p1": 0.135,
+   "p2": 0.26,
+   "p3": 0.355,
+   "c1": 0.005,
+   "c2": 0.015,
+   "c3": 0.555,
+   "fixed": 5500000,
+   "build": 750000,
+   "cac": 76000
+  },
+  "raw": {
+   "arr": 61187730.97345133,
+   "gm": 0.4607692189318535,
+   "perCust": 125863.49557522121,
+   "counts": {
+    "llf": 66.4070796460177,
+    "frfi": 95.15044247787611,
+    "sra": 62.442477876106196
+   },
+   "rawMix": 226,
+   "be": 43.698134831421186,
+   "beFull": 49.656971399342254,
+   "pb": 7.245945266592021
+  },
+  "shown": {
+   "arr": "$61.2M",
+   "gm": "46%",
+   "be": "44",
+   "pb": "7.2mo",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "66 firms",
+   "cnt_frfi": "95 banks and insurers",
+   "cnt_sra": "62 companies",
+   "mixnote": "sums to 226%, scaled to 100"
+  },
+  "note": "$125,863 contribution per customer. At 224 customers you are 174 past the point where the build is paid back."
+ },
+ {
+  "in": {
+   "customers": 9,
+   "mix_llf": 40,
+   "mix_frfi": 58,
+   "mix_sra": 35,
+   "p1": 0.425,
+   "p2": 0.485,
+   "p3": 0.62,
+   "c1": 0.39,
+   "c2": 0.345,
+   "c3": 0.64,
+   "fixed": 1000000,
+   "build": 4550000,
+   "cac": 52500
+  },
+  "raw": {
+   "arr": 4880588.34586466,
+   "gm": 0.17032759439439557,
+   "perCust": 92366.5413533833,
+   "counts": {
+    "llf": 2.706766917293233,
+    "frfi": 3.924812030075188,
+    "sra": 2.3684210526315788
+   },
+   "rawMix": 133,
+   "be": 10.82643114430495,
+   "beFull": 60.08669285089247,
+   "pb": 6.820651620912118
+  },
+  "shown": {
+   "arr": "$4.9M",
+   "gm": "17%",
+   "be": "11",
+   "pb": "6.8mo",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "3 firms",
+   "cnt_frfi": "4 banks and insurers",
+   "cnt_sra": "2 companies",
+   "mixnote": "sums to 133%, scaled to 100"
+  },
+  "note": "$92,367 contribution per customer. 2 more customers before fixed cost is covered."
+ },
+ {
+  "in": {
+   "customers": 334,
+   "mix_llf": 49,
+   "mix_frfi": 67,
+   "mix_sra": 42,
+   "p1": 0.065,
+   "p2": 0.105,
+   "p3": 0.475,
+   "c1": 0.095,
+   "c2": 0.4,
+   "c3": 0.065,
+   "fixed": 650000,
+   "build": 3250000,
+   "cac": 4000
+  },
+  "raw": {
+   "arr": 71232898.73417722,
+   "gm": -0.1048609668516486,
+   "perCust": -22363.92405063293,
+   "counts": {
+    "llf": 103.58227848101265,
+    "frfi": 141.63291139240505,
+    "sra": 88.78481012658227
+   },
+   "rawMix": 158,
+   "be": "Infinity",
+   "beFull": "Infinity",
+   "pb": "Infinity"
+  },
+  "shown": {
+   "arr": "$71.2M",
+   "gm": "-10%",
+   "be": "never",
+   "pb": "never",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "104 firms",
+   "cnt_frfi": "142 banks and insurers",
+   "cnt_sra": "89 companies",
+   "mixnote": "sums to 158%, scaled to 100"
+  },
+  "note": "Contribution per customer is -$22,364. Fixed cost is never covered."
+ },
+ {
+  "in": {
+   "customers": 171,
+   "mix_llf": 35,
+   "mix_frfi": 41,
+   "mix_sra": 79,
+   "p1": 0.45,
+   "p2": 0.015,
+   "p3": 0.735,
+   "c1": 0.345,
+   "c2": 0.395,
+   "c3": 0.77,
+   "fixed": 3150000,
+   "build": 3750000,
+   "cac": 96500
+  },
+  "raw": {
+   "arr": 53818664.51612904,
+   "gm": -0.3140335772707705,
+   "perCust": -98835.48387096774,
+   "counts": {
+    "llf": 38.61290322580645,
+    "frfi": 45.23225806451613,
+    "sra": 87.15483870967742
+   },
+   "rawMix": 155,
+   "be": "Infinity",
+   "beFull": "Infinity",
+   "pb": "Infinity"
+  },
+  "shown": {
+   "arr": "$53.8M",
+   "gm": "-31%",
+   "be": "never",
+   "pb": "never",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "39 firms",
+   "cnt_frfi": "45 banks and insurers",
+   "cnt_sra": "87 companies",
+   "mixnote": "sums to 155%, scaled to 100"
+  },
+  "note": "Contribution per customer is -$98,835. Fixed cost is never covered."
+ },
+ {
+  "in": {
+   "customers": 14,
+   "mix_llf": 6,
+   "mix_frfi": 48,
+   "mix_sra": 74,
+   "p1": 0.16,
+   "p2": 0.29,
+   "p3": 0.5,
+   "c1": 0.07,
+   "c2": 0.165,
+   "c3": 0.06,
+   "fixed": 750000,
+   "build": 4700000,
+   "cac": 31500
+  },
+  "raw": {
+   "arr": 3001403.125,
+   "gm": 0.6096153986312651,
+   "perCust": 130692.96875,
+   "counts": {
+    "llf": 0.65625,
+    "frfi": 5.25,
+    "sra": 8.09375
+   },
+   "rawMix": 128,
+   "be": 5.738640779020486,
+   "beFull": 41.700789660882194,
+   "pb": 2.892274952626325
+  },
+  "shown": {
+   "arr": "$3.0M",
+   "gm": "61%",
+   "be": "6",
+   "pb": "2.9mo",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "1 firms",
+   "cnt_frfi": "5 banks and insurers",
+   "cnt_sra": "8 companies",
+   "mixnote": "sums to 128%, scaled to 100"
+  },
+  "note": "$130,693 contribution per customer. Operating cost is covered. 28 more customers pay back the build."
+ },
+ {
+  "in": {
+   "customers": 310,
+   "mix_llf": 99,
+   "mix_frfi": 70,
+   "mix_sra": 16,
+   "p1": 0.105,
+   "p2": 0.08,
+   "p3": 0.47,
+   "c1": 0.25,
+   "c2": 0.295,
+   "c3": 0.355,
+   "fixed": 5300000,
+   "build": 1850000,
+   "cac": 38500
+  },
+  "raw": {
+   "arr": 86760537.83783783,
+   "gm": -0.3385091098366151,
+   "perCust": -94739.4594594595,
+   "counts": {
+    "llf": 165.89189189189187,
+    "frfi": 117.2972972972973,
+    "sra": 26.810810810810814
+   },
+   "rawMix": 185,
+   "be": "Infinity",
+   "beFull": "Infinity",
+   "pb": "Infinity"
+  },
+  "shown": {
+   "arr": "$86.8M",
+   "gm": "-34%",
+   "be": "never",
+   "pb": "never",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "166 firms",
+   "cnt_frfi": "117 banks and insurers",
+   "cnt_sra": "27 companies",
+   "mixnote": "sums to 185%, scaled to 100"
+  },
+  "note": "Contribution per customer is -$94,739. Fixed cost is never covered."
+ },
+ {
+  "in": {
+   "customers": 154,
+   "mix_llf": 56,
+   "mix_frfi": 85,
+   "mix_sra": 97,
+   "p1": 0.34,
+   "p2": 0.44,
+   "p3": 0.63,
+   "c1": 0.07,
+   "c2": 0.125,
+   "c3": 0.72,
+   "fixed": 4050000,
+   "build": 3100000,
+   "cac": 92000
+  },
+  "raw": {
+   "arr": 68310258.8235294,
+   "gm": 0.49515157657828324,
+   "perCust": 219635.92436974787,
+   "counts": {
+    "llf": 36.23529411764706,
+    "frfi": 55,
+    "sra": 62.76470588235294
+   },
+   "rawMix": 238,
+   "be": 18.439606415123578,
+   "beFull": 32.553873053860144,
+   "pb": 5.026500119085538
+  },
+  "shown": {
+   "arr": "$68.3M",
+   "gm": "50%",
+   "be": "19",
+   "pb": "5.0mo",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "36 firms",
+   "cnt_frfi": "55 banks and insurers",
+   "cnt_sra": "63 companies",
+   "mixnote": "sums to 238%, scaled to 100"
+  },
+  "note": "$219,636 contribution per customer. At 154 customers you are 121 past the point where the build is paid back."
+ },
+ {
+  "in": {
+   "customers": 58,
+   "mix_llf": 99,
+   "mix_frfi": 86,
+   "mix_sra": 27,
+   "p1": 0.27,
+   "p2": 0.3,
+   "p3": 0.06,
+   "c1": 0.1,
+   "c2": 0.04,
+   "c3": 0.13,
+   "fixed": 2300000,
+   "build": 2150000,
+   "cac": 80500
+  },
+  "raw": {
+   "arr": 16715818.867924528,
+   "gm": 0.6694768507607302,
+   "perCust": 192945.75471698114,
+   "counts": {
+    "llf": 27.08490566037736,
+    "frfi": 23.528301886792455,
+    "sra": 7.386792452830188
+   },
+   "rawMix": 212,
+   "be": 11.920448850370985,
+   "beFull": 23.063477123543862,
+   "pb": 5.006588517155814
+  },
+  "shown": {
+   "arr": "$16.7M",
+   "gm": "67%",
+   "be": "12",
+   "pb": "5.0mo",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "27 firms",
+   "cnt_frfi": "24 banks and insurers",
+   "cnt_sra": "7 companies",
+   "mixnote": "sums to 212%, scaled to 100"
+  },
+  "note": "$192,946 contribution per customer. At 58 customers you are 34 past the point where the build is paid back."
+ },
+ {
+  "in": {
+   "customers": 250,
+   "mix_llf": 1,
+   "mix_frfi": 23,
+   "mix_sra": 97,
+   "p1": 0.185,
+   "p2": 0.215,
+   "p3": 0.03,
+   "c1": 0.48,
+   "c2": 0.01,
+   "c3": 0.48,
+   "fixed": 350000,
+   "build": 1750000,
+   "cac": 66500
+  },
+  "raw": {
+   "arr": 33682851.23966943,
+   "gm": -0.6115810458518629,
+   "perCust": -82399.17355371898,
+   "counts": {
+    "llf": 2.066115702479339,
+    "frfi": 47.5206611570248,
+    "sra": 200.41322314049586
+   },
+   "rawMix": 121,
+   "be": "Infinity",
+   "beFull": "Infinity",
+   "pb": "Infinity"
+  },
+  "shown": {
+   "arr": "$33.7M",
+   "gm": "-61%",
+   "be": "never",
+   "pb": "never",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "2 firms",
+   "cnt_frfi": "48 banks and insurers",
+   "cnt_sra": "200 companies",
+   "mixnote": "sums to 121%, scaled to 100"
+  },
+  "note": "Contribution per customer is -$82,399. Fixed cost is never covered."
+ },
+ {
+  "in": {
+   "customers": 19,
+   "mix_llf": 46,
+   "mix_frfi": 75,
+   "mix_sra": 57,
+   "p1": 0.135,
+   "p2": 0.275,
+   "p3": 0.465,
+   "c1": 0.45,
+   "c2": 0.475,
+   "c3": 0.275,
+   "fixed": 1550000,
+   "build": 1550000,
+   "cac": 9500
+  },
+  "raw": {
+   "arr": 5534465.168539327,
+   "gm": -0.44755849656311003,
+   "perCust": -130368.25842696633,
+   "counts": {
+    "llf": 4.9101123595505625,
+    "frfi": 8.00561797752809,
+    "sra": 6.084269662921349
+   },
+   "rawMix": 178,
+   "be": "Infinity",
+   "beFull": "Infinity",
+   "pb": "Infinity"
+  },
+  "shown": {
+   "arr": "$5.5M",
+   "gm": "-45%",
+   "be": "never",
+   "pb": "never",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "5 firms",
+   "cnt_frfi": "8 banks and insurers",
+   "cnt_sra": "6 companies",
+   "mixnote": "sums to 178%, scaled to 100"
+  },
+  "note": "Contribution per customer is -$130,368. Fixed cost is never covered."
+ },
+ {
+  "in": {
+   "customers": 243,
+   "mix_llf": 93,
+   "mix_frfi": 49,
+   "mix_sra": 25,
+   "p1": 0.125,
+   "p2": 0.44,
+   "p3": 0.245,
+   "c1": 0.17,
+   "c2": 0.285,
+   "c3": 0.02,
+   "fixed": 1850000,
+   "build": 4300000,
+   "cac": 80500
+  },
+  "raw": {
+   "arr": 98621622.754491,
+   "gm": 0.46759962819245465,
+   "perCust": 189775.44910179637,
+   "counts": {
+    "llf": 135.32335329341316,
+    "frfi": 71.29940119760478,
+    "sra": 36.377245508982035
+   },
+   "rawMix": 167,
+   "be": 9.748363177407906,
+   "beFull": 32.40672083300466,
+   "pb": 5.090226394257317
+  },
+  "shown": {
+   "arr": "$98.6M",
+   "gm": "47%",
+   "be": "10",
+   "pb": "5.1mo",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "135 firms",
+   "cnt_frfi": "71 banks and insurers",
+   "cnt_sra": "36 companies",
+   "mixnote": "sums to 167%, scaled to 100"
+  },
+  "note": "$189,775 contribution per customer. At 243 customers you are 210 past the point where the build is paid back."
+ },
+ {
+  "in": {
+   "customers": 23,
+   "mix_llf": 87,
+   "mix_frfi": 34,
+   "mix_sra": 65,
+   "p1": 0.49,
+   "p2": 0.07,
+   "p3": 0.61,
+   "c1": 0.06,
+   "c2": 0.44,
+   "c3": 0.005,
+   "fixed": 4900000,
+   "build": 2450000,
+   "cac": 86000
+  },
+  "raw": {
+   "arr": 8935005.376344087,
+   "gm": 0.3909759608065655,
+   "perCust": 151885.75268817207,
+   "counts": {
+    "llf": 10.758064516129032,
+    "frfi": 4.204301075268817,
+    "sra": 8.037634408602152
+   },
+   "rawMix": 186,
+   "be": 32.26109041352884,
+   "beFull": 48.39163562029326,
+   "pb": 6.794580674849339
+  },
+  "shown": {
+   "arr": "$8.9M",
+   "gm": "39%",
+   "be": "33",
+   "pb": "6.8mo",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "11 firms",
+   "cnt_frfi": "4 banks and insurers",
+   "cnt_sra": "8 companies",
+   "mixnote": "sums to 186%, scaled to 100"
+  },
+  "note": "$151,886 contribution per customer. 10 more customers before fixed cost is covered."
+ },
+ {
+  "in": {
+   "customers": 297,
+   "mix_llf": 25,
+   "mix_frfi": 25,
+   "mix_sra": 75,
+   "p1": 0.345,
+   "p2": 0.495,
+   "p3": 0.075,
+   "c1": 0.07,
+   "c2": 0.26,
+   "c3": 0.38,
+   "fixed": 900000,
+   "build": 950000,
+   "cac": 84500
+  },
+  "raw": {
+   "arr": 94725180,
+   "gm": 0.44064714366338487,
+   "perCust": 140539.99999999997,
+   "counts": {
+    "llf": 59.400000000000006,
+    "frfi": 59.400000000000006,
+    "sra": 178.2
+   },
+   "rawMix": 125,
+   "be": 6.403870784118402,
+   "beFull": 13.163512167354492,
+   "pb": 7.215027750106732
+  },
+  "shown": {
+   "arr": "$94.7M",
+   "gm": "44%",
+   "be": "7",
+   "pb": "7.2mo",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "59 firms",
+   "cnt_frfi": "59 banks and insurers",
+   "cnt_sra": "178 companies",
+   "mixnote": "sums to 125%, scaled to 100"
+  },
+  "note": "$140,540 contribution per customer. At 297 customers you are 283 past the point where the build is paid back."
+ },
+ {
+  "in": {
+   "customers": 55,
+   "mix_llf": 69,
+   "mix_frfi": 92,
+   "mix_sra": 2,
+   "p1": 0.495,
+   "p2": 0.2,
+   "p3": 0.075,
+   "c1": 0.16,
+   "c2": 0.125,
+   "c3": 0.17,
+   "fixed": 5450000,
+   "build": 4500000,
+   "cac": 98500
+  },
+  "raw": {
+   "arr": 17093476.993865028,
+   "gm": 0.43244368950341355,
+   "perCust": 134399.38650306748,
+   "counts": {
+    "llf": 23.282208588957054,
+    "frfi": 31.04294478527607,
+    "sra": 0.6748466257668712
+   },
+   "rawMix": 163,
+   "be": 40.550780340620165,
+   "beFull": 74.0330760347102,
+   "pb": 8.794683002314319
+  },
+  "shown": {
+   "arr": "$17.1M",
+   "gm": "43%",
+   "be": "41",
+   "pb": "8.8mo",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "23 firms",
+   "cnt_frfi": "31 banks and insurers",
+   "cnt_sra": "1 companies",
+   "mixnote": "sums to 163%, scaled to 100"
+  },
+  "note": "$134,399 contribution per customer. Operating cost is covered. 20 more customers pay back the build."
+ },
+ {
+  "in": {
+   "customers": 92,
+   "mix_llf": 90,
+   "mix_frfi": 97,
+   "mix_sra": 42,
+   "p1": 0.27,
+   "p2": 0.105,
+   "p3": 0.485,
+   "c1": 0.215,
+   "c2": 0.175,
+   "c3": 0.78,
+   "fixed": 3200000,
+   "build": 1150000,
+   "cac": 1500
+  },
+  "raw": {
+   "arr": 28161641.92139738,
+   "gm": -0.2838062426888073,
+   "perCust": -86874.45414847168,
+   "counts": {
+    "llf": 36.15720524017467,
+    "frfi": 38.96943231441048,
+    "sra": 16.87336244541485
+   },
+   "rawMix": 229,
+   "be": "Infinity",
+   "beFull": "Infinity",
+   "pb": "Infinity"
+  },
+  "shown": {
+   "arr": "$28.2M",
+   "gm": "-28%",
+   "be": "never",
+   "pb": "never",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "36 firms",
+   "cnt_frfi": "39 banks and insurers",
+   "cnt_sra": "17 companies",
+   "mixnote": "sums to 229%, scaled to 100"
+  },
+  "note": "Contribution per customer is -$86,874. Fixed cost is never covered."
+ },
+ {
+  "in": {
+   "customers": 247,
+   "mix_llf": 81,
+   "mix_frfi": 53,
+   "mix_sra": 91,
+   "p1": 0.09,
+   "p2": 0.38,
+   "p3": 0.765,
+   "c1": 0.445,
+   "c2": 0.395,
+   "c3": 0.1,
+   "fixed": 4050000,
+   "build": 2400000,
+   "cac": 60000
+  },
+  "raw": {
+   "arr": 103667766.22222224,
+   "gm": 0.1904532468110072,
+   "perCust": 79934.66666666674,
+   "counts": {
+    "llf": 88.92,
+    "frfi": 58.18222222222222,
+    "sra": 99.89777777777778
+   },
+   "rawMix": 225,
+   "be": 50.666377541658974,
+   "beFull": 80.69089756634577,
+   "pb": 9.00735600740604
+  },
+  "shown": {
+   "arr": "$103.7M",
+   "gm": "19%",
+   "be": "51",
+   "pb": "9.0mo",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "89 firms",
+   "cnt_frfi": "58 banks and insurers",
+   "cnt_sra": "100 companies",
+   "mixnote": "sums to 225%, scaled to 100"
+  },
+  "note": "$79,935 contribution per customer. At 247 customers you are 166 past the point where the build is paid back."
+ },
+ {
+  "in": {
+   "customers": 222,
+   "mix_llf": 11,
+   "mix_frfi": 93,
+   "mix_sra": 20,
+   "p1": 0.14,
+   "p2": 0.46,
+   "p3": 0.78,
+   "c1": 0.31,
+   "c2": 0.29,
+   "c3": 0.76,
+   "fixed": 2750000,
+   "build": 1650000,
+   "cac": 23000
+  },
+  "raw": {
+   "arr": 89424822.58064516,
+   "gm": 0.07688842619471849,
+   "perCust": 30971.77419354834,
+   "counts": {
+    "llf": 19.693548387096776,
+    "frfi": 166.5,
+    "sra": 35.806451612903224
+   },
+   "rawMix": 124,
+   "be": 88.79052206743927,
+   "beFull": 142.06483530790283,
+   "pb": 8.911339669313906
+  },
+  "shown": {
+   "arr": "$89.4M",
+   "gm": "8%",
+   "be": "89",
+   "pb": "8.9mo",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "20 firms",
+   "cnt_frfi": "167 banks and insurers",
+   "cnt_sra": "36 companies",
+   "mixnote": "sums to 124%, scaled to 100"
+  },
+  "note": "$30,972 contribution per customer. At 222 customers you are 79 past the point where the build is paid back."
+ },
+ {
+  "in": {
+   "customers": 108,
+   "mix_llf": 99,
+   "mix_frfi": 5,
+   "mix_sra": 54,
+   "p1": 0.005,
+   "p2": 0.355,
+   "p3": 0.65,
+   "c1": 0.27,
+   "c2": 0.255,
+   "c3": 0.415,
+   "fixed": 1850000,
+   "build": 1450000,
+   "cac": 30500
+  },
+  "raw": {
+   "arr": 51221494.93670886,
+   "gm": 0.227914403320738,
+   "perCust": 108093.67088607595,
+   "counts": {
+    "llf": 67.67088607594937,
+    "frfi": 3.417721518987342,
+    "sra": 36.91139240506329
+   },
+   "rawMix": 158,
+   "be": 17.114785582125208,
+   "beFull": 30.52907698433145,
+   "pb": 3.3859521746258516
+  },
+  "shown": {
+   "arr": "$51.2M",
+   "gm": "23%",
+   "be": "18",
+   "pb": "3.4mo",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "68 firms",
+   "cnt_frfi": "3 banks and insurers",
+   "cnt_sra": "37 companies",
+   "mixnote": "sums to 158%, scaled to 100"
+  },
+  "note": "$108,094 contribution per customer. At 108 customers you are 77 past the point where the build is paid back."
+ },
+ {
+  "in": {
+   "customers": 36,
+   "mix_llf": 35,
+   "mix_frfi": 55,
+   "mix_sra": 86,
+   "p1": 0.105,
+   "p2": 0.325,
+   "p3": 0.58,
+   "c1": 0.28,
+   "c2": 0.405,
+   "c3": 0.04,
+   "fixed": 2550000,
+   "build": 350000,
+   "cac": 14000
+  },
+  "raw": {
+   "arr": 10095003.409090908,
+   "gm": 0.08377445502686233,
+   "perCust": 23491.76136363634,
+   "counts": {
+    "llf": 7.159090909090908,
+    "frfi": 11.25,
+    "sra": 17.59090909090909
+   },
+   "rawMix": 176,
+   "be": 108.54869332817368,
+   "beFull": 123.4475335889034,
+   "pb": 7.151443325150266
+  },
+  "shown": {
+   "arr": "$10.1M",
+   "gm": "8%",
+   "be": "109",
+   "pb": "7.2mo",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "7 firms",
+   "cnt_frfi": "11 banks and insurers",
+   "cnt_sra": "18 companies",
+   "mixnote": "sums to 176%, scaled to 100"
+  },
+  "note": "$23,492 contribution per customer. 73 more customers before fixed cost is covered."
+ },
+ {
+  "in": {
+   "customers": 75,
+   "mix_llf": 29,
+   "mix_frfi": 36,
+   "mix_sra": 20,
+   "p1": 0.075,
+   "p2": 0.16,
+   "p3": 0.34,
+   "c1": 0.025,
+   "c2": 0.075,
+   "c3": 0.18,
+   "fixed": 1700000,
+   "build": 1200000,
+   "cac": 14500
+  },
+  "raw": {
+   "arr": 16251397.058823531,
+   "gm": 0.5660825539885711,
+   "perCust": 122661.76470588236,
+   "counts": {
+    "llf": 25.58823529411765,
+    "frfi": 31.764705882352942,
+    "sra": 17.647058823529413
+   },
+   "rawMix": 85,
+   "be": 13.859249490468768,
+   "beFull": 23.642249130799662,
+   "pb": 1.4185349478479796
+  },
+  "shown": {
+   "arr": "$16.3M",
+   "gm": "57%",
+   "be": "14",
+   "pb": "1.4mo",
+   "d_arr": "base $21.3M",
+   "d_gm": "",
+   "d_be": "",
+   "d_pb": "",
+   "cnt_llf": "26 firms",
+   "cnt_frfi": "32 banks and insurers",
+   "cnt_sra": "18 companies",
+   "mixnote": "sums to 85%, scaled to 100"
+  },
+  "note": "$122,662 contribution per customer. At 75 customers you are 51 past the point where the build is paid back."
+ },
+ {
+  "in": {
+   "customers": 100,
+   "mix_llf": 26,
+   "mix_frfi": 50,
+   "mix_sra": 20,
+   "p1": 0.08,
+   "p2": 0.105,
+   "p3": 0.455,
+   "c1": 0.025,
+   "c2": 0.1,
+   "c3": 0.18,
+   "fixed": 1900000,
+   "build": 1200000,
+   "cac": 14500
+  },
+  "raw": {
+   "arr": 20914062.500000004,
+   "gm": 0.520931390860416,
+   "perCust": 108947.9166666667,
+   "counts": {
+    "llf": 27.083333333333332,
+    "frfi": 52.083333333333336,
+    "sra": 20.833333333333336
+   },
+   "rawMix": 96,
+   "be": 17.43952576728176,
+   "beFull": 28.453963093986033,
+   "pb": 1.5970934123721192
+  },
+  "shown": {
+   "arr": "$20.9M",
+   "gm": "52%",
+   "be": "18",
+   "pb": "1.6mo",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "27 firms",
+   "cnt_frfi": "52 banks and insurers",
+   "cnt_sra": "21 companies",
+   "mixnote": "sums to 96%, scaled to 100"
+  },
+  "note": "$108,948 contribution per customer. At 100 customers you are 71 past the point where the build is paid back."
+ },
+ {
+  "in": {
+   "customers": 100,
+   "mix_llf": 30,
+   "mix_frfi": 50,
+   "mix_sra": 20,
+   "p1": 0.08,
+   "p2": 0.165,
+   "p3": 0.27,
+   "c1": 0.03,
+   "c2": 0.075,
+   "c3": 0.23,
+   "fixed": 1700000,
+   "build": 1200000,
+   "cac": 14500
+  },
+  "raw": {
+   "arr": 19760000,
+   "gm": 0.4627024291497976,
+   "perCust": 91430,
+   "counts": {
+    "llf": 30,
+    "frfi": 50,
+    "sra": 20
+   },
+   "rawMix": 100,
+   "be": 18.59345947719567,
+   "beFull": 31.718254402274965,
+   "pb": 1.9030952641364978
+  },
+  "shown": {
+   "arr": "$19.8M",
+   "gm": "46%",
+   "be": "19",
+   "pb": "1.9mo",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "30 firms",
+   "cnt_frfi": "50 banks and insurers",
+   "cnt_sra": "20 companies",
+   "mixnote": ""
+  },
+  "note": "$91,430 contribution per customer. At 100 customers you are 68 past the point where the build is paid back."
+ },
+ {
+  "in": {
+   "customers": 80,
+   "mix_llf": 30,
+   "mix_frfi": 70,
+   "mix_sra": 20,
+   "p1": 0.08,
+   "p2": 0.16,
+   "p3": 0.47,
+   "c1": 0.03,
+   "c2": 0.075,
+   "c3": 0.11,
+   "fixed": 1500000,
+   "build": 1200000,
+   "cac": 17000
+  },
+  "raw": {
+   "arr": 19058000.000000004,
+   "gm": 0.6946164340434464,
+   "perCust": 165475.00000000006,
+   "counts": {
+    "llf": 20,
+    "frfi": 46.66666666666667,
+    "sra": 13.333333333333332
+   },
+   "rawMix": 120,
+   "be": 9.064813415923853,
+   "beFull": 16.316664148662934,
+   "pb": 1.232814624565644
+  },
+  "shown": {
+   "arr": "$19.1M",
+   "gm": "69%",
+   "be": "10",
+   "pb": "1.2mo",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "20 firms",
+   "cnt_frfi": "47 banks and insurers",
+   "cnt_sra": "13 companies",
+   "mixnote": "sums to 120%, scaled to 100"
+  },
+  "note": "$165,475 contribution per customer. At 80 customers you are 63 past the point where the build is paid back."
+ },
+ {
+  "in": {
+   "customers": 100,
+   "mix_llf": 30,
+   "mix_frfi": 42,
+   "mix_sra": 20,
+   "p1": 0.08,
+   "p2": 0.16,
+   "p3": 0.26,
+   "c1": 0.025,
+   "c2": 0.075,
+   "c3": 0.18,
+   "fixed": 1650000,
+   "build": 1300000,
+   "cac": 14500
+  },
+  "raw": {
+   "arr": 19530434.7826087,
+   "gm": 0.5222339715048977,
+   "perCust": 101994.56521739134,
+   "counts": {
+    "llf": 32.608695652173914,
+    "frfi": 45.65217391304348,
+    "sra": 21.73913043478261
+   },
+   "rawMix": 92,
+   "be": 16.177332551819678,
+   "beFull": 28.923109713859425,
+   "pb": 1.705973250919166
+  },
+  "shown": {
+   "arr": "$19.5M",
+   "gm": "52%",
+   "be": "17",
+   "pb": "1.7mo",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "33 firms",
+   "cnt_frfi": "46 banks and insurers",
+   "cnt_sra": "22 companies",
+   "mixnote": "sums to 92%, scaled to 100"
+  },
+  "note": "$101,995 contribution per customer. At 100 customers you are 71 past the point where the build is paid back."
+ },
+ {
+  "in": {
+   "customers": 112,
+   "mix_llf": 30,
+   "mix_frfi": 50,
+   "mix_sra": 26,
+   "p1": 0.08,
+   "p2": 0.105,
+   "p3": 0.34,
+   "c1": 0.025,
+   "c2": 0.105,
+   "c3": 0.18,
+   "fixed": 1700000,
+   "build": 1200000,
+   "cac": 10000
+  },
+  "raw": {
+   "arr": 20160845.283018865,
+   "gm": 0.4333151649826003,
+   "perCust": 77999.99999999999,
+   "counts": {
+    "llf": 31.69811320754717,
+    "frfi": 52.83018867924528,
+    "sra": 27.471698113207548
+   },
+   "rawMix": 106,
+   "be": 21.7948717948718,
+   "beFull": 37.17948717948719,
+   "pb": 1.5384615384615388
+  },
+  "shown": {
+   "arr": "$20.2M",
+   "gm": "43%",
+   "be": "22",
+   "pb": "1.5mo",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "32 firms",
+   "cnt_frfi": "53 banks and insurers",
+   "cnt_sra": "27 companies",
+   "mixnote": "sums to 106%, scaled to 100"
+  },
+  "note": "$78,000 contribution per customer. At 112 customers you are 74 past the point where the build is paid back."
+ },
+ {
+  "in": {
+   "customers": 100,
+   "mix_llf": 30,
+   "mix_frfi": 50,
+   "mix_sra": 20,
+   "p1": 0.11,
+   "p2": 0.16,
+   "p3": 0.34,
+   "c1": 0.02,
+   "c2": 0.075,
+   "c3": 0.155,
+   "fixed": 1700000,
+   "build": 1550000,
+   "cac": 14500
+  },
+  "raw": {
+   "arr": 22313000,
+   "gm": 0.6263837224936136,
+   "perCust": 139765,
+   "counts": {
+    "llf": 30,
+    "frfi": 50,
+    "sra": 20
+   },
+   "rawMix": 100,
+   "be": 12.163274067184203,
+   "beFull": 23.253318069616856,
+   "pb": 1.2449468751117947
+  },
+  "shown": {
+   "arr": "$22.3M",
+   "gm": "63%",
+   "be": "13",
+   "pb": "1.2mo",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "30 firms",
+   "cnt_frfi": "50 banks and insurers",
+   "cnt_sra": "20 companies",
+   "mixnote": ""
+  },
+  "note": "$139,765 contribution per customer. At 100 customers you are 76 past the point where the build is paid back."
+ },
+ {
+  "in": {
+   "customers": 132,
+   "mix_llf": 30,
+   "mix_frfi": 50,
+   "mix_sra": 20,
+   "p1": 0.08,
+   "p2": 0.16,
+   "p3": 0.4,
+   "c1": 0.03,
+   "c2": 0.06,
+   "c3": 0.18,
+   "fixed": 1900000,
+   "build": 1200000,
+   "cac": 14500
+  },
+  "raw": {
+   "arr": 30241200.000000004,
+   "gm": 0.6253601047577477,
+   "perCust": 143270.00000000003,
+   "counts": {
+    "llf": 39.6,
+    "frfi": 66,
+    "sra": 26.400000000000002
+   },
+   "rawMix": 100,
+   "be": 13.261673762825431,
+   "beFull": 21.637467718294126,
+   "pb": 1.2144901235429606
+  },
+  "shown": {
+   "arr": "$30.2M",
+   "gm": "63%",
+   "be": "14",
+   "pb": "1.2mo",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "",
+   "d_pb": "base 1.4",
+   "cnt_llf": "40 firms",
+   "cnt_frfi": "66 banks and insurers",
+   "cnt_sra": "26 companies",
+   "mixnote": ""
+  },
+  "note": "$143,270 contribution per customer. At 132 customers you are 110 past the point where the build is paid back."
+ },
+ {
+  "in": {
+   "customers": 100,
+   "mix_llf": 30,
+   "mix_frfi": 40,
+   "mix_sra": 20,
+   "p1": 0.06,
+   "p2": 0.11,
+   "p3": 0.34,
+   "c1": 0.025,
+   "c2": 0.05,
+   "c3": 0.15,
+   "fixed": 1700000,
+   "build": 1400000,
+   "cac": 14500
+  },
+  "raw": {
+   "arr": 18714444.44444444,
+   "gm": 0.6079973876387816,
+   "perCust": 113783.3333333333,
+   "counts": {
+    "llf": 33.33333333333333,
+    "frfi": 44.44444444444444,
+    "sra": 22.22222222222222
+   },
+   "rawMix": 90,
+   "be": 14.940676724769302,
+   "beFull": 27.2447634392852,
+   "pb": 1.5292222059469758
+  },
+  "shown": {
+   "arr": "$18.7M",
+   "gm": "61%",
+   "be": "15",
+   "pb": "1.5mo",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "33 firms",
+   "cnt_frfi": "44 banks and insurers",
+   "cnt_sra": "22 companies",
+   "mixnote": "sums to 90%, scaled to 100"
+  },
+  "note": "$113,783 contribution per customer. At 100 customers you are 72 past the point where the build is paid back."
+ },
+ {
+  "in": {
+   "customers": 100,
+   "mix_llf": 31,
+   "mix_frfi": 54,
+   "mix_sra": 20,
+   "p1": 0.08,
+   "p2": 0.145,
+   "p3": 0.33,
+   "c1": 0.025,
+   "c2": 0.075,
+   "c3": 0.135,
+   "fixed": 1700000,
+   "build": 1500000,
+   "cac": 14500
+  },
+  "raw": {
+   "arr": 20349285.714285713,
+   "gm": 0.6081294534732703,
+   "perCust": 123749.99999999999,
+   "counts": {
+    "llf": 29.523809523809526,
+    "frfi": 51.42857142857142,
+    "sra": 19.047619047619047
+   },
+   "rawMix": 105,
+   "be": 13.737373737373739,
+   "beFull": 25.85858585858586,
+   "pb": 1.4060606060606062
+  },
+  "shown": {
+   "arr": "$20.3M",
+   "gm": "61%",
+   "be": "14",
+   "pb": "1.4mo",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "",
+   "d_pb": "",
+   "cnt_llf": "30 firms",
+   "cnt_frfi": "51 banks and insurers",
+   "cnt_sra": "19 companies",
+   "mixnote": "sums to 105%, scaled to 100"
+  },
+  "note": "$123,750 contribution per customer. At 100 customers you are 74 past the point where the build is paid back."
+ },
+ {
+  "in": {
+   "customers": 100,
+   "mix_llf": 30,
+   "mix_frfi": 53,
+   "mix_sra": 23,
+   "p1": 0.1,
+   "p2": 0.1,
+   "p3": 0.27,
+   "c1": 0.025,
+   "c2": 0.075,
+   "c3": 0.18,
+   "fixed": 1700000,
+   "build": 1200000,
+   "cac": 14500
+  },
+  "raw": {
+   "arr": 16883773.58490566,
+   "gm": 0.4720452818380941,
+   "perCust": 79699.05660377361,
+   "counts": {
+    "llf": 28.30188679245283,
+    "frfi": 50,
+    "sra": 21.69811320754717
+   },
+   "rawMix": 106,
+   "be": 21.330239935606816,
+   "beFull": 36.386879890152805,
+   "pb": 2.183212793409168
+  },
+  "shown": {
+   "arr": "$16.9M",
+   "gm": "47%",
+   "be": "22",
+   "pb": "2.2mo",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "28 firms",
+   "cnt_frfi": "50 banks and insurers",
+   "cnt_sra": "22 companies",
+   "mixnote": "sums to 106%, scaled to 100"
+  },
+  "note": "$79,699 contribution per customer. At 100 customers you are 63 past the point where the build is paid back."
+ },
+ {
+  "in": {
+   "customers": 63,
+   "mix_llf": 40,
+   "mix_frfi": 35,
+   "mix_sra": 14,
+   "p1": 0.08,
+   "p2": 0.12,
+   "p3": 0.34,
+   "c1": 0.025,
+   "c2": 0.075,
+   "c3": 0.235,
+   "fixed": 1700000,
+   "build": 1200000,
+   "cac": 14500
+  },
+  "raw": {
+   "arr": 14199067.415730337,
+   "gm": 0.4401914352659653,
+   "perCust": 99211.23595505615,
+   "counts": {
+    "llf": 28.314606741573034,
+    "frfi": 24.775280898876407,
+    "sra": 9.910112359550562
+   },
+   "rawMix": 89,
+   "be": 17.135155949172127,
+   "beFull": 29.230560148587745,
+   "pb": 1.7538336089152646
+  },
+  "shown": {
+   "arr": "$14.2M",
+   "gm": "44%",
+   "be": "18",
+   "pb": "1.8mo",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "28 firms",
+   "cnt_frfi": "25 banks and insurers",
+   "cnt_sra": "10 companies",
+   "mixnote": "sums to 89%, scaled to 100"
+  },
+  "note": "$99,211 contribution per customer. At 63 customers you are 33 past the point where the build is paid back."
+ },
+ {
+  "in": {
+   "customers": 86,
+   "mix_llf": 30,
+   "mix_frfi": 47,
+   "mix_sra": 26,
+   "p1": 0.08,
+   "p2": 0.155,
+   "p3": 0.34,
+   "c1": 0.025,
+   "c2": 0.075,
+   "c3": 0.18,
+   "fixed": 1700000,
+   "build": 1200000,
+   "cac": 14000
+  },
+  "raw": {
+   "arr": 17577857.281553395,
+   "gm": 0.5672661981565178,
+   "perCust": 115945.63106796113,
+   "counts": {
+    "llf": 25.048543689320386,
+    "frfi": 39.24271844660194,
+    "sra": 21.70873786407767
+   },
+   "rawMix": 103,
+   "be": 14.662044480171494,
+   "beFull": 25.011722936763135,
+   "pb": 1.44895498392283
+  },
+  "shown": {
+   "arr": "$17.6M",
+   "gm": "57%",
+   "be": "15",
+   "pb": "1.4mo",
+   "d_arr": "base $21.3M",
+   "d_gm": "",
+   "d_be": "base 14",
+   "d_pb": "",
+   "cnt_llf": "25 firms",
+   "cnt_frfi": "39 banks and insurers",
+   "cnt_sra": "22 companies",
+   "mixnote": "sums to 103%, scaled to 100"
+  },
+  "note": "$115,946 contribution per customer. At 86 customers you are 60 past the point where the build is paid back."
+ },
+ {
+  "in": {
+   "customers": 77,
+   "mix_llf": 33,
+   "mix_frfi": 50,
+   "mix_sra": 20,
+   "p1": 0.09,
+   "p2": 0.16,
+   "p3": 0.205,
+   "c1": 0.035,
+   "c2": 0.075,
+   "c3": 0.18,
+   "fixed": 1700000,
+   "build": 1600000,
+   "cac": 11500
+  },
+  "raw": {
+   "arr": 14217339.805825243,
+   "gm": 0.4751288253233779,
+   "perCust": 87728.15533980583,
+   "counts": {
+    "llf": 24.66990291262136,
+    "frfi": 37.37864077669903,
+    "sra": 14.951456310679612
+   },
+   "rawMix": 103,
+   "be": 19.378043382027446,
+   "beFull": 37.61620185922975,
+   "pb": 1.5730411686586985
+  },
+  "shown": {
+   "arr": "$14.2M",
+   "gm": "48%",
+   "be": "20",
+   "pb": "1.6mo",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "25 firms",
+   "cnt_frfi": "37 banks and insurers",
+   "cnt_sra": "15 companies",
+   "mixnote": "sums to 103%, scaled to 100"
+  },
+  "note": "$87,728 contribution per customer. At 77 customers you are 39 past the point where the build is paid back."
+ },
+ {
+  "in": {
+   "customers": 90,
+   "mix_llf": 39,
+   "mix_frfi": 50,
+   "mix_sra": 20,
+   "p1": 0.06,
+   "p2": 0.16,
+   "p3": 0.225,
+   "c1": 0.03,
+   "c2": 0.075,
+   "c3": 0.21,
+   "fixed": 1700000,
+   "build": 1200000,
+   "cac": 14500
+  },
+  "raw": {
+   "arr": 16833715.596330278,
+   "gm": 0.42240343347639486,
+   "perCust": 79006.88073394497,
+   "counts": {
+    "llf": 32.201834862385326,
+    "frfi": 41.284403669724774,
+    "sra": 16.51376146788991
+   },
+   "rawMix": 109,
+   "be": 21.51711324643655,
+   "beFull": 36.70566377333294,
+   "pb": 2.2023398263999763
+  },
+  "shown": {
+   "arr": "$16.8M",
+   "gm": "42%",
+   "be": "22",
+   "pb": "2.2mo",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "32 firms",
+   "cnt_frfi": "41 banks and insurers",
+   "cnt_sra": "17 companies",
+   "mixnote": "sums to 109%, scaled to 100"
+  },
+  "note": "$79,007 contribution per customer. At 90 customers you are 53 past the point where the build is paid back."
+ },
+ {
+  "in": {
+   "customers": 100,
+   "mix_llf": 30,
+   "mix_frfi": 42,
+   "mix_sra": 20,
+   "p1": 0.08,
+   "p2": 0.16,
+   "p3": 0.36,
+   "c1": 0.025,
+   "c2": 0.075,
+   "c3": 0.24,
+   "fixed": 1700000,
+   "build": 1300000,
+   "cac": 14500
+  },
+  "raw": {
+   "arr": 22236956.521739133,
+   "gm": 0.507356535340698,
+   "perCust": 112820.65217391307,
+   "counts": {
+    "llf": 32.608695652173914,
+    "frfi": 45.65217391304348,
+    "sra": 21.73913043478261
+   },
+   "rawMix": 92,
+   "be": 15.068163206320147,
+   "beFull": 26.59087624644732,
+   "pb": 1.5422708222939445
+  },
+  "shown": {
+   "arr": "$22.2M",
+   "gm": "51%",
+   "be": "16",
+   "pb": "1.5mo",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "33 firms",
+   "cnt_frfi": "46 banks and insurers",
+   "cnt_sra": "22 companies",
+   "mixnote": "sums to 92%, scaled to 100"
+  },
+  "note": "$112,821 contribution per customer. At 100 customers you are 73 past the point where the build is paid back."
+ },
+ {
+  "in": {
+   "customers": 115,
+   "mix_llf": 30,
+   "mix_frfi": 50,
+   "mix_sra": 19,
+   "p1": 0.1,
+   "p2": 0.16,
+   "p3": 0.34,
+   "c1": 0.025,
+   "c2": 0.075,
+   "c3": 0.235,
+   "fixed": 1800000,
+   "build": 1300000,
+   "cac": 16500
+  },
+  "raw": {
+   "arr": 25444040.404040404,
+   "gm": 0.5180925858290722,
+   "perCust": 114629.29292929292,
+   "counts": {
+    "llf": 34.84848484848485,
+    "frfi": 58.08080808080808,
+    "sra": 22.07070707070707
+   },
+   "rawMix": 99,
+   "be": 15.702792488742809,
+   "beFull": 27.04369817505706,
+   "pb": 1.727307173761709
+  },
+  "shown": {
+   "arr": "$25.4M",
+   "gm": "52%",
+   "be": "16",
+   "pb": "1.7mo",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "35 firms",
+   "cnt_frfi": "58 banks and insurers",
+   "cnt_sra": "22 companies",
+   "mixnote": "sums to 99%, scaled to 100"
+  },
+  "note": "$114,629 contribution per customer. At 115 customers you are 87 past the point where the build is paid back."
+ },
+ {
+  "in": {
+   "customers": 100,
+   "mix_llf": 30,
+   "mix_frfi": 36,
+   "mix_sra": 20,
+   "p1": 0.1,
+   "p2": 0.16,
+   "p3": 0.34,
+   "c1": 0.025,
+   "c2": 0.095,
+   "c3": 0.16,
+   "fixed": 2150000,
+   "build": 1200000,
+   "cac": 14500
+  },
+  "raw": {
+   "arr": 22623255.81395349,
+   "gm": 0.561780427631579,
+   "perCust": 127093.02325581395,
+   "counts": {
+    "llf": 34.883720930232556,
+    "frfi": 41.86046511627907,
+    "sra": 23.25581395348837
+   },
+   "rawMix": 86,
+   "be": 16.916742909423604,
+   "beFull": 26.35864592863678,
+   "pb": 1.3690759377859103
+  },
+  "shown": {
+   "arr": "$22.6M",
+   "gm": "56%",
+   "be": "17",
+   "pb": "1.4mo",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "",
+   "cnt_llf": "35 firms",
+   "cnt_frfi": "42 banks and insurers",
+   "cnt_sra": "23 companies",
+   "mixnote": "sums to 86%, scaled to 100"
+  },
+  "note": "$127,093 contribution per customer. At 100 customers you are 73 past the point where the build is paid back."
+ },
+ {
+  "in": {
+   "customers": 100,
+   "mix_llf": 41,
+   "mix_frfi": 33,
+   "mix_sra": 20,
+   "p1": 0.085,
+   "p2": 0.16,
+   "p3": 0.34,
+   "c1": 0.025,
+   "c2": 0.075,
+   "c3": 0.18,
+   "fixed": 1700000,
+   "build": 1500000,
+   "cac": 14500
+  },
+  "raw": {
+   "arr": 24063563.829787236,
+   "gm": 0.5669381845511113,
+   "perCust": 136425.53191489363,
+   "counts": {
+    "llf": 43.61702127659575,
+    "frfi": 35.1063829787234,
+    "sra": 21.27659574468085
+   },
+   "rawMix": 94,
+   "be": 12.461010605115408,
+   "beFull": 23.45601996257018,
+   "pb": 1.2754210854647534
+  },
+  "shown": {
+   "arr": "$24.1M",
+   "gm": "57%",
+   "be": "13",
+   "pb": "1.3mo",
+   "d_arr": "base $21.3M",
+   "d_gm": "",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "44 firms",
+   "cnt_frfi": "35 banks and insurers",
+   "cnt_sra": "21 companies",
+   "mixnote": "sums to 94%, scaled to 100"
+  },
+  "note": "$136,426 contribution per customer. At 100 customers you are 76 past the point where the build is paid back."
+ },
+ {
+  "in": {
+   "customers": 86,
+   "mix_llf": 35,
+   "mix_frfi": 43,
+   "mix_sra": 20,
+   "p1": 0.08,
+   "p2": 0.16,
+   "p3": 0.465,
+   "c1": 0.025,
+   "c2": 0.075,
+   "c3": 0.18,
+   "fixed": 1100000,
+   "build": 1200000,
+   "cac": 19500
+  },
+  "raw": {
+   "arr": 22372505.10204082,
+   "gm": 0.6275532718161939,
+   "perCust": 163255.10204081636,
+   "counts": {
+    "llf": 30.714285714285715,
+    "frfi": 37.73469387755102,
+    "sra": 17.551020408163264
+   },
+   "rawMix": 98,
+   "be": 6.737921120070003,
+   "beFull": 14.088380523782734,
+   "pb": 1.4333395837239824
+  },
+  "shown": {
+   "arr": "$22.4M",
+   "gm": "63%",
+   "be": "7",
+   "pb": "1.4mo",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "",
+   "cnt_llf": "31 firms",
+   "cnt_frfi": "38 banks and insurers",
+   "cnt_sra": "18 companies",
+   "mixnote": "sums to 98%, scaled to 100"
+  },
+  "note": "$163,255 contribution per customer. At 86 customers you are 71 past the point where the build is paid back."
+ },
+ {
+  "in": {
+   "customers": 100,
+   "mix_llf": 0,
+   "mix_frfi": 0,
+   "mix_sra": 0,
+   "p1": 0.08,
+   "p2": 0.16,
+   "p3": 0.34,
+   "c1": 0.025,
+   "c2": 0.075,
+   "c3": 0.18,
+   "fixed": 1700000,
+   "build": 1200000,
+   "cac": 14500
+  },
+  "raw": {
+   "arr": 0,
+   "gm": 0,
+   "perCust": 0,
+   "counts": {
+    "llf": 0,
+    "frfi": 0,
+    "sra": 0
+   },
+   "rawMix": 0,
+   "be": "Infinity",
+   "beFull": "Infinity",
+   "pb": "Infinity"
+  },
+  "shown": {
+   "arr": "$0",
+   "gm": "0%",
+   "be": "never",
+   "pb": "never",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "0 firms",
+   "cnt_frfi": "0 banks and insurers",
+   "cnt_sra": "0 companies",
+   "mixnote": "set at least one"
+  },
+  "note": "Contribution per customer is $0. Fixed cost is never covered."
+ },
+ {
+  "in": {
+   "customers": 1,
+   "mix_llf": 30,
+   "mix_frfi": 50,
+   "mix_sra": 20,
+   "p1": 0.08,
+   "p2": 0.16,
+   "p3": 0.34,
+   "c1": 0.025,
+   "c2": 0.075,
+   "c3": 0.18,
+   "fixed": 1700000,
+   "build": 1200000,
+   "cac": 14500
+  },
+  "raw": {
+   "arr": 213440,
+   "gm": 0.5712846701649176,
+   "perCust": 121935,
+   "counts": {
+    "llf": 0.3,
+    "frfi": 0.5,
+    "sra": 0.2
+   },
+   "rawMix": 100,
+   "be": 13.94185426661746,
+   "beFull": 23.783163160700372,
+   "pb": 1.4269897896420225
+  },
+  "shown": {
+   "arr": "$213K",
+   "gm": "57%",
+   "be": "14",
+   "pb": "1.4mo",
+   "d_arr": "base $21.3M",
+   "d_gm": "",
+   "d_be": "",
+   "d_pb": "",
+   "cnt_llf": "0 firms",
+   "cnt_frfi": "1 banks and insurers",
+   "cnt_sra": "0 companies",
+   "mixnote": ""
+  },
+  "note": "$121,935 contribution per customer. 13 more customers before fixed cost is covered."
+ },
+ {
+  "in": {
+   "customers": 100,
+   "mix_llf": 30,
+   "mix_frfi": 50,
+   "mix_sra": 20,
+   "p1": 0,
+   "p2": 0,
+   "p3": 0,
+   "c1": 0.025,
+   "c2": 0.075,
+   "c3": 0.18,
+   "fixed": 1700000,
+   "build": 1200000,
+   "cac": 14500
+  },
+  "raw": {
+   "arr": 2110000,
+   "gm": -3.3367298578199054,
+   "perCust": -70405,
+   "counts": {
+    "llf": 30,
+    "frfi": 50,
+    "sra": 20
+   },
+   "rawMix": 100,
+   "be": "Infinity",
+   "beFull": "Infinity",
+   "pb": "Infinity"
+  },
+  "shown": {
+   "arr": "$2.1M",
+   "gm": "-334%",
+   "be": "never",
+   "pb": "never",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "30 firms",
+   "cnt_frfi": "50 banks and insurers",
+   "cnt_sra": "20 companies",
+   "mixnote": ""
+  },
+  "note": "Contribution per customer is -$70,405. Fixed cost is never covered."
+ },
+ {
+  "in": {
+   "customers": 100,
+   "mix_llf": 30,
+   "mix_frfi": 50,
+   "mix_sra": 20,
+   "p1": 0.08,
+   "p2": 0.16,
+   "p3": 0.34,
+   "c1": 0.025,
+   "c2": 0.075,
+   "c3": 0.18,
+   "fixed": 1700000,
+   "build": 0,
+   "cac": 14500
+  },
+  "raw": {
+   "arr": 21344000,
+   "gm": 0.5712846701649176,
+   "perCust": 121935,
+   "counts": {
+    "llf": 30,
+    "frfi": 50,
+    "sra": 20
+   },
+   "rawMix": 100,
+   "be": 13.94185426661746,
+   "beFull": 13.94185426661746,
+   "pb": 1.4269897896420225
+  },
+  "shown": {
+   "arr": "$21.3M",
+   "gm": "57%",
+   "be": "14",
+   "pb": "1.4mo",
+   "d_arr": "",
+   "d_gm": "",
+   "d_be": "",
+   "d_pb": "",
+   "cnt_llf": "30 firms",
+   "cnt_frfi": "50 banks and insurers",
+   "cnt_sra": "20 companies",
+   "mixnote": ""
+  },
+  "note": "$121,935 contribution per customer. At 100 customers you are 86 past break-even."
+ },
+ {
+  "in": {
+   "customers": 100,
+   "mix_llf": 30,
+   "mix_frfi": 50,
+   "mix_sra": 20,
+   "p1": 0.08,
+   "p2": 0.16,
+   "p3": 0.34,
+   "c1": 0.025,
+   "c2": 0.075,
+   "c3": 0.18,
+   "fixed": 0,
+   "build": 1200000,
+   "cac": 14500
+  },
+  "raw": {
+   "arr": 21344000,
+   "gm": 0.5712846701649176,
+   "perCust": 121935,
+   "counts": {
+    "llf": 30,
+    "frfi": 50,
+    "sra": 20
+   },
+   "rawMix": 100,
+   "be": 0,
+   "beFull": 9.841308894082912,
+   "pb": 1.4269897896420225
+  },
+  "shown": {
+   "arr": "$21.3M",
+   "gm": "57%",
+   "be": "0",
+   "pb": "1.4mo",
+   "d_arr": "",
+   "d_gm": "",
+   "d_be": "base 14",
+   "d_pb": "",
+   "cnt_llf": "30 firms",
+   "cnt_frfi": "50 banks and insurers",
+   "cnt_sra": "20 companies",
+   "mixnote": ""
+  },
+  "note": "$121,935 contribution per customer. At 100 customers you are 90 past the point where the build is paid back."
+ },
+ {
+  "in": {
+   "customers": 100,
+   "mix_llf": 30,
+   "mix_frfi": 50,
+   "mix_sra": 20,
+   "p1": 0.08,
+   "p2": 0.16,
+   "p3": 0.34,
+   "c1": 0.025,
+   "c2": 0.075,
+   "c3": 0.18,
+   "fixed": 1700000,
+   "build": 1200000,
+   "cac": 0
+  },
+  "raw": {
+   "arr": 21344000,
+   "gm": 0.5712846701649176,
+   "perCust": 121935,
+   "counts": {
+    "llf": 30,
+    "frfi": 50,
+    "sra": 20
+   },
+   "rawMix": 100,
+   "be": 13.94185426661746,
+   "beFull": 23.783163160700372,
+   "pb": 0
+  },
+  "shown": {
+   "arr": "$21.3M",
+   "gm": "57%",
+   "be": "14",
+   "pb": "0.0mo",
+   "d_arr": "",
+   "d_gm": "",
+   "d_be": "",
+   "d_pb": "base 1.4",
+   "cnt_llf": "30 firms",
+   "cnt_frfi": "50 banks and insurers",
+   "cnt_sra": "20 companies",
+   "mixnote": ""
+  },
+  "note": "$121,935 contribution per customer. At 100 customers you are 76 past the point where the build is paid back."
+ },
+ {
+  "in": {
+   "customers": 100,
+   "mix_llf": 0,
+   "mix_frfi": 0,
+   "mix_sra": 0,
+   "p1": 0,
+   "p2": 0,
+   "p3": 0,
+   "c1": 0,
+   "c2": 0,
+   "c3": 0,
+   "fixed": 1700000,
+   "build": 1200000,
+   "cac": 14500
+  },
+  "raw": {
+   "arr": 0,
+   "gm": 0,
+   "perCust": 0,
+   "counts": {
+    "llf": 0,
+    "frfi": 0,
+    "sra": 0
+   },
+   "rawMix": 0,
+   "be": "Infinity",
+   "beFull": "Infinity",
+   "pb": "Infinity"
+  },
+  "shown": {
+   "arr": "$0",
+   "gm": "0%",
+   "be": "never",
+   "pb": "never",
+   "d_arr": "base $21.3M",
+   "d_gm": "base 57%",
+   "d_be": "base 14",
+   "d_pb": "base 1.4",
+   "cnt_llf": "0 firms",
+   "cnt_frfi": "0 banks and insurers",
+   "cnt_sra": "0 companies",
+   "mixnote": "set at least one"
+  },
+  "note": "Contribution per customer is $0. Fixed cost is never covered."
+ }
+]
